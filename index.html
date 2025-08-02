@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sacramento&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Food Menu</title>
+  </head>
+  <body>
+    <nav>
+      <div class="container">
+        <div class="logo">
+          <span class="food">Food</span>
+          <span class="empire">Empire</span>
+        </div>
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <div class="nav-content" id="navContent" >
+          <ul class="nav-link">
+            <li><a href="#">favorite fruits</a></li>
+            <li><a href="#">fruit shop </a></li>
+            <li><a href="#">about us</a></li>
+          </ul>
+          <div class="nav-icon">
+            <span> <i class="fa-solid fa-right-to-bracket"></i></span>
+            <span class="cart">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- start header -->
+    <header>
+      <div class="header-content">
+        <div class="container">
+          <div class="header-content-top">
+            <div class="header-left">
+              <div class="content-left">
+                <div>
+                  <div class="content-num"><span>01</span>/02</div>
+                  <h4>Anannas</h4>
+                  <p>
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                    do amet sint.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="header-right">
+              <div class="content-right">
+                <div>
+                  <h1>
+                    fruit
+                    <span>Fruit Mania</span>
+                    Delivery
+                  </h1>
+                  <p>
+                    Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                    do amet sint. Velit officia consequat duis enim velit
+                    mollit. Exercitation veniam consequat sunt nostrud amet.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="header-content-bttom">
+          <div class="fruit-item">
+            <div class="fruit-item-img">
+              <img src="orange.jpg" alt="orange" />
+            </div>
+            <div class="fruit-text">
+              <div class="fruit-item-text">
+                <h6>orange</h6>
+                <p>
+                  Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                  amet sint.
+                </p>
+                <span> Amet minim mollit non deserunt ullamco </span>
+              </div>
+              >
+              <div class="fruit-item-buy">
+                <div class="price">
+                  <span class="current-price">39$</span>
+                  <span class="past-price">50$</span>
+                </div>
+                <button>buynow</button>
+              </div>
+            </div>
+          </div>
+          <div class="fruit-item">
+            <div class="fruit-item-img">
+              <img src="orange.jpg" alt="orange" />
+            </div>
+            <div class="fruit-text">
+              <div class="fruit-item-text">
+                <h6>orange</h6>
+                <p>
+                  Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                  amet sint.
+                </p>
+                <span> Amet minim mollit non deserunt ullamco </span>
+              </div>
+              >
+              <div class="fruit-item-buy">
+                <div class="price">
+                  <span class="current-price">39$</span>
+                  <span class="past-price">50$</span>
+                </div>
+                <button>buynow</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end header -->
+
+    <!-- start section Favorite Fruits -->
+    <section class="favorite-fruit">
+      <div class="container">
+        <div class="header-fruit">
+          <h2>Favorite Fruits</h2>
+          <button class="btn">
+            more <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+        <div class="favorite-fruit-content">
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/orande.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/pinable.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/apple.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- start section  Fruits Shop -->
+    <section class="fruit-shop">
+      <div class="container">
+        <div class="header-fruit">
+          <h2>Favorite Fruits</h2>
+          <button class="btn">
+            more <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+        <div class="favorite-fruit-content">
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+          <div class="favorite-item">
+            <div class="favorite-img">
+              <img src="./image/favorite-fruit/banana.jpg" alt="fruit" />
+            </div>
+            <div class="favorite-text">
+              <h5>Banana</h5>
+              <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint.
+              </p>
+              <div class="price">
+                <span class="current-price">39$</span>
+                <span class="past-price">50$</span>
+              </div>
+              <div class="buy">
+                <div class="count-pice">
+                  <span>+</span>
+                  <span>1</span>
+                  <span>-</span>
+                </div>
+                <button class="btn btn-ui">buy now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about  -->
+
+    <section class="about">
+      <div class="container">
+        <div class="header-fruit">
+          <h2>About US</h2>
+          <div class="arrow-btn">
+            <span class="arrow-left">
+              <i class="fa-solid fa-angle-left"></i>
+            </span>
+            <span class="arrow-right">
+              <i class="fa-solid fa-angle-right"></i>
+            </span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="about-item">
+            <div class="about-header">
+              <div class="about-img">
+                <img
+                  src="./image/favorite-fruit/apple.jpg"
+                  alt="personal page"
+                />
+              </div>
+              <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+            <h4>name</h4>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint.
+            </p>
+          </div>
+          <div class="about-item">
+            <div class="about-header">
+              <div class="about-img">
+                <img
+                  src="./image/favorite-fruit/apple.jpg"
+                  alt="personal page"
+                />
+              </div>
+              <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+            <h4>name</h4>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint.
+            </p>
+          </div>
+          <div class="about-item">
+            <div class="about-header">
+              <div class="about-img">
+                <img
+                  src="./image/favorite-fruit/apple.jpg"
+                  alt="personal page"
+                />
+              </div>
+              <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+            <h4>name</h4>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint.
+            </p>
+          </div>
+          <div class="about-item">
+            <div class="about-header">
+              <div class="about-img">
+                <img
+                  src="./image/favorite-fruit/apple.jpg"
+                  alt="personal page"
+                />
+              </div>
+              <div class="star">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+            <h4>name</h4>
+            <p>
+              Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+              amet sint.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <h2 class="footer-header">Subscribe to newsletter</h2>
+          <div class="search">
+            <input type="text" placeholder="Enter your email" />
+            <button class="btn btn-sub">Subscribe</button>
+          </div>
+
+          <div class="social-media">
+            <ul>
+              <li>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-buttom">
+          <div class="logo">
+            <span class="food">Food</span>
+            <span class="empire">Empire</span>
+          </div>
+          <ul class="nav-link">
+            <li><a href="#">favorite fruits</a></li>
+            <li><a href="#">fruit shop </a></li>
+            <li><a href="#">about us</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const hamburger = document.getElementById('hamburger');
+      const navContent = document.getElementById('navContent');
+
+      hamburger.addEventListener('click', () => {
+        navContent.classList.toggle('show');
+      });
+    </script>
+  </body>
+</html>
